@@ -1,0 +1,42 @@
+## @file
+#  OVMF DXE Driver for publishing ACPI Windows Platform Binary Table (WPBT).
+#
+#  SPDX-License-Identifier: BSD-2-Clause-Patent
+##
+
+[Defines]
+  INF_VERSION                    = 0x0001001B
+  BASE_NAME                      = WpbtDxe
+  FILE_GUID                      = 4A91F2C0-7E3B-4D85-9C62-1B5E8A74D309
+  MODULE_TYPE                    = DXE_DRIVER
+  VERSION_STRING                 = 1.0
+  ENTRY_POINT                    = WpbtDxeEntryPoint
+
+[Sources]
+  WpbtDxe.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+  MdeModulePkg/MdeModulePkg.dec
+  OvmfPkg/OvmfPkg.dec
+
+[LibraryClasses]
+  BaseLib
+  BaseMemoryLib
+  DebugLib
+  DxeServicesLib
+  MemoryAllocationLib
+  UefiBootServicesTableLib
+  UefiDriverEntryPoint
+  UefiRuntimeServicesTableLib
+
+[Protocols]
+  gEfiAcpiTableProtocolGuid                     ## CONSUMES
+
+[Guids]
+  gOvmfWpbtBinaryFileGuid                       ## CONSUMES
+  gOvmfVariableGuid                             ## CONSUMES
+
+[Depex]
+  gEfiAcpiTableProtocolGuid AND
+  gEfiVariableArchProtocolGuid

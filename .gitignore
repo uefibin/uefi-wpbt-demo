@@ -1,0 +1,17 @@
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.pfx
+*.tmp
+*.log
+*.qcow2
+*.vhd
+*.vdi
+*.fd
+native-app/EmbeddedLauncher.h
+.vs/
+x64/
+Release/
+Debug/
