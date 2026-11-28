@@ -76,6 +76,12 @@ native-app\build_native.bat
 
 ---
 
+## 实测效果截图（QEMU + OVMF + Windows 10 22H2）
+
+![UEFI 那点事演示 APP 实测截图](docs/demo_screenshot.png)
+
+---
+
 ## 本地测试验证说明
 
 Windows `smss.exe` 会强制校验证书签名与 `/INTEGRITYCHECK`。在测试虚拟机中验证完整链路前，请先以管理员身份执行一次：
